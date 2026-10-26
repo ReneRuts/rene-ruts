@@ -3,7 +3,25 @@
 use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
+Route::get('/sitemap.xml', function () {
+    // YYYY-MM-DD
+    $urls = [
+        [
+            'loc' => '/',
+            'lastmod' => '2026-10-26',
+            'priority' => '1.0',
+            'changefreq' => 'yearly',
+        ],
+        [
+            'loc' => '/en',
+            'lastmod' => '2026-10-26',
+            'priority' => '1.0',
+            'changefreq' => 'yearly',
+        ]
+    ];
+});
+
+            Route::get('/', function () {
 App::setLocale('nl');
 return view('landing');
 })->name('home.nl');
