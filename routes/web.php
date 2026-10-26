@@ -17,7 +17,7 @@ Route::get('/sitemap.xml', function () {
             'lastmod' => '2026-10-26',
             'priority' => '1.0',
             'changefreq' => 'yearly',
-        ]
+        ],
     ];
     return response()
         ->view('sitemap', ['urls' => $urls])
