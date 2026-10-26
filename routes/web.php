@@ -1,4 +1,4 @@
-<?php 
+<?php
 
 use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Route;
@@ -19,14 +19,17 @@ Route::get('/sitemap.xml', function () {
             'changefreq' => 'yearly',
         ]
     ];
+    return response()
+        ->view('sitemap', ['urls' => $urls])
+        ->header('Content-Type', 'application/xml');
 });
 
-            Route::get('/', function () {
-App::setLocale('nl');
-return view('landing');
+Route::get('/', function () {
+    App::setLocale('nl');
+    return view('landing');
 })->name('home.nl');
 
 Route::get('/en', function () {
-App::setLocale('en');
-return view('landing');
+    App::setLocale('en');
+    return view('landing');
 })->name('home.en');
