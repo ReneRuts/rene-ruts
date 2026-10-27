@@ -2,7 +2,7 @@
 
 return [
     'title' => 'René Ruts | Webontwikkelaar en student Cybersecurity',
-    'description' => 'Persoonlijke website van René Ruts, derdejaarsstudent Cybersecurity aan Howest. Ik maak websites op maat voor verenigingen, evenementen en andere projecten in Sint-Niklaas en omgeving.',
+    'description' => 'René Ruts, derdejaarsstudent Cybersecurity aan Howest. Ik maak websites op maat voor verenigingen, evenementen en andere projecten.',
 
     'role' => 'Student Cybersecurity en webontwikkelaar',
 

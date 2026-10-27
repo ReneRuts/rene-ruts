@@ -2,7 +2,7 @@
 
 return [
     'title' => 'René Ruts | Web developer and Cybersecurity student',
-    'description' => 'Personal website of René Ruts, third-year cybersecurity student at Howest. I build custom websites for associations, events and other projects in Sint-Niklaas and the surrounding area.',
+    'description' => 'René Ruts, third-year cybersecurity student at Howest. I build custom websites for associations, events and other projects.',
 
     'role' => 'Cybersecurity student and web developer',
 
