@@ -145,7 +145,6 @@
                     class="hover:text-stone-900">{{ __('landing.github') }}</a>
                 <a href="{{ $linkedin }}" target="_blank" rel="noopener"
                     class="hover:text-stone-900">{{ __('landing.linkedin') }}</a>
-                <a href="mailto:{{ $mail }}" class="hover:text-stone-900">{{ $mail }}</a>
             </div>
         </div>
     </footer>
