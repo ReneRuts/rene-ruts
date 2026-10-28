@@ -9,7 +9,7 @@ return [
     'study' => 'Ik zit in het derde jaar van de bachelor Cybersecurity aan Howest. De vakken omtrent websecurity vind ik het interessantst.',
     'project' => 'Naast mijn studie bouw ik websites. Zo maakte ik :site, de website voor Dag van de Jeugdbeweging Sint-Niklaas, en :site2, de website van Air-Man Ballooning.',
     'services' => 'Heb je zelf een website nodig? Ik maak websites op maat voor verenigingen, evenementen en andere projecten, met oog voor veiligheid en snelheid.',
-    'contact' => 'Benieuwd naar mijn werk of wil je iets met me bespreken? Maak een connectie met me via :linkedin of stuur mij een mailtje via :mail.',
+    'contact' => 'Benieuwd naar mijn werk of wil je iets met me bespreken? Maak een connectie met me via :linkedin.',
 
     'github' => 'GitHub',
     'linkedin' => 'LinkedIn',

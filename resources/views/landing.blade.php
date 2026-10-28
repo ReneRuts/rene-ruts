@@ -4,7 +4,6 @@
     $linkClass = 'underline decoration-stone-400 underline-offset-4 hover:decoration-stone-800';
     $github = 'https://github.com/ReneRuts';
     $linkedin = 'https://www.linkedin.com/in/René-Ruts';
-    $mail = 'rene.ruts2@gmail.com';
 
     $locale = app()->getLocale();
     $canonical = $locale === 'en' ? route('home.en') : route('home.nl');
@@ -28,7 +27,6 @@
                 'jobTitle' => __('landing.role'),
                 'description' => __('landing.description'),
                 'image' => $ogImage,
-                'email' => 'mailto:' . $mail,
                 'address' => [
                     '@type' => 'PostalAddress',
                     'addressLocality' => 'Sint-Niklaas',
@@ -132,7 +130,6 @@
             <p>
                 {!! __('landing.contact', [
                     'linkedin' => '<a href="' . $linkedin . '" target="_blank" rel="noopener" class="' . $linkClass . '">LinkedIn</a>',
-                    'mail' => '<a href="mailto:' . $mail . '" class="' . $linkClass . '">' . $mail . '</a>',
                 ]) !!}
             </p>
         </div>
